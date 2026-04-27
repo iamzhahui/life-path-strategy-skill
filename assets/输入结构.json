@@ -1,0 +1,33 @@
+{
+  "birth_profile": {
+    "birth_date": "",
+    "birth_time": "",
+    "birth_location": "",
+    "gender": ""
+  },
+  "life_history": [
+    {
+      "age_or_year": "",
+      "domain": "education|career|relationship|health|finance|location|family|other",
+      "event": "",
+      "impact": "",
+      "user_interpretation": ""
+    }
+  ],
+  "current_context": {
+    "age": null,
+    "city": "",
+    "career": "",
+    "relationship_status": "",
+    "health_energy": "",
+    "financial_context": "",
+    "external_environment": ""
+  },
+  "prediction_goal": {
+    "decision": "",
+    "time_horizon": "",
+    "preferred_style": "conservative|balanced|aggressive|unknown",
+    "constraints": [],
+    "success_definition": ""
+  }
+}
